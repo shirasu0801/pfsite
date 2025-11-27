@@ -1,0 +1,106 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+========================
+
+Next.js/Vercel 関連
+
+========================
+
+Next.js のビルド出力ディレクトリ
+
+.next/
+
+Next.js のキャッシュディレクトリ
+
+.vercel/
+out/
+
+Vercel の設定ファイル (機密情報を含む可能性)
+
+.vercel/
+.vercel-build-output
+
+========================
+
+Node.js 関連
+
+========================
+
+依存関係がインストールされるディレクトリ
+
+node_modules/
+
+npm のログファイル
+
+npm-debug.log
+.npm/
+
+npm のキャッシュ
+
+npm-cache/
+
+Yarn のロックファイル (npmを使用している場合は不要だが、含めておくと安全)
+
+yarn.lock
+
+========================
+
+環境情報 / ログ
+
+========================
+
+環境変数を定義するファイル (APIキーやシークレットを含む可能性)
+
+開発環境、本番環境のいずれもGitに含めるべきではありません
+
+.env
+.env.local
+.env.development
+.env.production
+
+ログファイル
+
+.log
+npm-debug.log
+
+========================
+
+TypeScript / IDE 関連
+
+========================
+
+TypeScript のコンパイル出力ディレクトリ
+
+Next.js は自動で処理するが、念のため
+
+dist/
+build/
+
+IDE (VS Codeなど) の設定ファイルやキャッシュ
+
+.vscode/
+.idea/
+*.swp
+.DS_Store # macOS のメタデータファイル
